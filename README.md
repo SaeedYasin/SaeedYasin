@@ -64,12 +64,9 @@ https://gist.github.com/SaeedYasin
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 November 2026 - To: 29 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-JSON         35 mins               ███████████████▓░░░░░░░░░   62.99 %
-TypeScript   11 mins               █████░░░░░░░░░░░░░░░░░░░░   20.22 %
-GraphQL      7 mins                ███▒░░░░░░░░░░░░░░░░░░░░░   13.02 %
-Rust         2 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
