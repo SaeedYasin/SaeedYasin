@@ -64,13 +64,13 @@ https://gist.github.com/SaeedYasin
 <!--START_SECTION:waka-->
 
 ```txt
-From: 17 December 2026 - To: 24 December 2026
+From: 18 December 2026 - To: 25 December 2026
 
-TypeScript   9 hrs 25 mins         ██████████████████▓░░░░░░   74.45 %
-Markdown     51 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.80 %
-Other        51 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.72 %
-JSON         45 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.94 %
-CSS          26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 %
+TypeScript   8 hrs 17 mins         █████████████████████▒░░░   84.84 %
+Other        41 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.11 %
+CSS          26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 %
+JavaScript   13 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.23 %
+JSON         7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.34 %
 ```
 
 <!--END_SECTION:waka-->
